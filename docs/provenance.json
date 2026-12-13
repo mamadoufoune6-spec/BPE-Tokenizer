@@ -1,0 +1,8 @@
+{
+  "origin_repository": "https://github.com/mamadoufoune6-spec/BPE-Autoregressive-Transformer",
+  "original_files": {
+    "learning\\corpus.py": "81c786b14f30151054709a30d79b3946de70322707dad951ed8d40d90b86f27d",
+    "learning\\tokeniser.py": "14b01dafe04126fea9a70241407a3ac4f3a6df04c12b011ae812148906d63af4"
+  },
+  "tokenizer_sha256": "77f11532fb39f143b7b2bf340503bb1dfe9c77056385458dc6bf5237bfc93042"
+}
